@@ -1,20 +1,20 @@
 {
-  "timestamp": "2026-11-09T07:44:37+00:00",
-  "batch": "batch_20261109074437_mild.csv",
+  "timestamp": "2026-11-16T07:45:50+00:00",
+  "batch": "batch_20261116074550_mild.csv",
   "n_rows": 5000,
   "model": "churn_model",
   "model_version": 2,
   "n_drifted_features": 1,
   "n_warning_features": 1,
-  "score_psi": 0.07919819564621364,
+  "score_psi": 0.08110208807027999,
   "ref_mean_score": 0.2076691037529754,
-  "cur_mean_score": 0.2579461956220983,
-  "ks_p_value": 1.5166401629277215e-36,
+  "cur_mean_score": 0.26036633862250913,
+  "ks_p_value": 4.100955381118595e-34,
   "reference_auc": 0.7541734122195076,
-  "current_auc": 0.773928904796493,
-  "current_churn_rate": 0.2784,
+  "current_auc": 0.7610464684363876,
+  "current_churn_rate": 0.2676,
   "reference_churn_rate": 0.2002,
-  "model_age_days": 24.99,
+  "model_age_days": 32.0,
   "decision": {
     "retrain": false,
     "severity": "warning",
@@ -27,17 +27,17 @@
       },
       "prediction_drift": {
         "triggered": false,
-        "value": 0.0792,
+        "value": 0.0811,
         "rule": "PSI skor \u2265 0.2"
       },
       "performance_decay": {
         "triggered": false,
-        "value": -0.0198,
+        "value": -0.0069,
         "rule": "penurunan AUC \u2265 0.05"
       },
       "staleness": {
         "triggered": false,
-        "value": 25.0,
+        "value": 32.0,
         "rule": "umur model \u2265 90 hari"
       },
       "enough_new_data": {
